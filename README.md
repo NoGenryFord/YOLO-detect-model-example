@@ -149,7 +149,7 @@ pip install -r requirements.txt
 ## Performance Tips & Compilation
 
 - For best speed on Raspberry Pi, use:
-  - Lower video resolution (e.g., 320x240)
+  - Lower video resolution (e.g., 240x240)
   - Lower FPS (e.g., 15)
 - For maximum performance, use hardware acceleration (e.g., OpenVINO, Coral, or NPU if available on your Pi).
 
