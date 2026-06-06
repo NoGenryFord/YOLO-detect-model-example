@@ -5,3 +5,5 @@ __pycache__/
 *.pyo
 .vscode/
 raspberry_pi_source/
+
+.idea
